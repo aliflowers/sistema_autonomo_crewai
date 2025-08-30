@@ -1,0 +1,12 @@
+# requirements.txt
+crewai
+crewai-tools
+python-dotenv
+google-generativeai
+langchain-google-genai
+python-binance
+tradingview-ta
+pandas
+numpy
+loguru
+# TA-Lib todavía requiere instalación manual
